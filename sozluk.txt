@@ -809,3 +809,8 @@ ziyaret=görüşme
 ziynet=süs
 zor=çetin
 zulüm=kıyım
+telefon=uzgöreç
+
+
+
+
