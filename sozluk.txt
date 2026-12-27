@@ -809,7 +809,7 @@ ziyaret=görüşme
 ziynet=süs
 zor=çetin
 zulüm=kıyım
-telefon=uzseseç
+telefon=uzses
 televizyon=uzgöreç
 
 
