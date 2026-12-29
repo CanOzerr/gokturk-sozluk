@@ -998,4 +998,313 @@ tedavi=sağaltım
 doktor=sağaltman
 
 
+abone=üye
+adaptasyon=uyumlama
+adres=konum
+afiş=duvar ilanı
+ajanda=günce
+
+akademi=yüksekokul
+aksiyon=eylem
+albüm=derleme
+
+alternatif=seçenek
+
+ambargo=kısıtlama
+
+
+analist=çözümleyici
+anons=duyuru
+anten=alıcı çubuk
+antik=eskiçağ
+apartman=çok katlı yapı
+aparat=ek parça
+arşiv=belgelik
+asistan=yardımcı
+aspirin=ağrı kesici
+atölye=işlik
+avantaj=üstünlük
+avukat=savunman
+bakteri=canlıcık
+balans=denge
+balkon=çıkma
+
+bandaj=sargı
+
+baraj=su bendi
+barkod=çizgi im
+barometre=basınç ölçer
+baskül=kantar
+batarya=pil takımı
+
+benzin=akaryakıt
+berber=tıraşçı
+bisiklet=çift teker
+blok=yığın
+blog=günce
+
+bonus=ek ödül
+boykot=dışlama
+branş=dal
+brifing=bilgilendirme
+broşür=tanıtım kitapçığı
+bütçe=ödenek
+
+
+çimento=bağlayıcı toz
+data=veri
+
+delege=temsilci
+demokrasi=budun yönetimi
+demonstrasyon=gösteri
+depo=ambar
+depresyon=çökkünlük
+deşifre=çözümleme
+detay=ayrıntı
+
+diagnoz=tanı
+diyalog=karşılıklı konuşma
+
+dinamik=devingen
+diploma=bitirme belgesi
+direktif=buyruk
+
+
+distribütör=dağıtıcı
+doktrin=öğreti
+doktor=sağaltman
+doküman=belge
+
+
+
+doz=ölçü
+
+
+duş=yıkama
+efekt=etki
+egzersiz=alıştırma
+ekip=takım
+ekipman=donanım
+ekonomi=tutum
+ekran=görüntülük
+ekstra=ek
+elektrik=kıvılcım gücü
+elektronik=akım bilimi
+element=öğe
+eleman=üye
+emisyon=salım
+enerji=erke
+entelektüel=aydın
+enteresan=ilginç
+
+envanter=sayım çizelgesi
+epizot=bölüm
+
+eskiz=taslak
+etik=töre bilimi
+etiket=yafta
+etüt=çalışma
+evrim=dönüşüm
+faktör=etken
+fanatik=aşırı bağlı
+fantazi=düşlem
+
+faul=kural dışı
+federasyon=birlik
+fenomen=olgu
+festival=şenlik
+figür=biçim
+filtre=süzgeç
+final=son
+
+firma=kuruluş
+fizik=doğabilim
+
+format=biçim
+formül=kalıp
+forum=tartışma alanı
+fosil=taşıl
+fotoğraf=ışıkyazı
+fren=durdurucu
+frekans=titreşim sayısı
+galeri=sergi salonu
+
+garaj=taşıt evi
+garanti=güvence
+
+
+
+gen=kalıtım birimi
+generatör=üreteç
+genetik=kalıtım bilimi
+
+geometri=biçimbilim
+
+gitar=telli çalgı
+global=yuvarsal
+glikoz=üzüm şekeri
+grafik=çizge
+
+gramer=dilbilgisi
+grup=öbek
+
+güverte=gemi tabanı
+halüsinasyon=sanrı
+ham=işlenmemiş
+
+hangar=uçak evi
+hareket=devinim
+harmoni=uyum
+hedef=amaç
+helikopter=dönerkanat
+heykel=yontu
+hibrit=melez
+hijyen=sağlık kuralları
+hikaye=öykü
+hobi=uğraş
+holding=ortaklık takımı
+hologram=üç boyutlu görüntü
+hormon=salgı
+horoskop=burç yorumu
+hostes=kabin görevlisi
+otel=konukevi
+hümanizm=kişinselcilik
+ideoloji=düşünce dizgesi
+idman=antrenman
+idol=örnek kişi
+illegal=yasadışı
+illüstrasyon=çizim
+imaj=imgesel görünüm
+
+implant=yerleştirme
+indeks=dizin
+
+
+infrared=kızılötesi
+
+inşaat=yapım
+integral=bütünlev
+
+interaktif=etkileşimli
+internet=genel ağ
+
+
+
+izole=yalıtılmış
+jargon=meslek dili
+jenerasyon=kuşak
+jeneratör=üreteç
+
+jeoloji=yerbilim
+jilet=tıraş bıçağı
+jokey=at binicisi
+jüri=seçiciler kurulu
+kabin=bölme
+kablo=tel
+
+
+kaktüs=dikenci
+kalori=ısı birimi
+kamera=çekergeç
+kamp=konaklama
+kampanya=seferberlik
+kampüs=yerleşke
+
+
+
+kapasite=sığa
+kapitalizm=anamalcılık
+kaptan=gemici başı
+karakter=kişilik
+karantina=ayrılımkaç
+karbon=öğe
+kart=levha
+kartel=tekel birliği
+
+kask=başlık
+katalog=dizelge
+
+
+
+kavram=düşünce birimi
+
+kazino=kumarevi
+
+kelime=sözcük
+keman=yaylıç
+
+kep=başlık
+kervan=katar
+kesin=net
+
+klasik=köklü
+klavye=tuşluk
+klinik=sağlık evi
+klip=kesitgörüt
+klon=eşaynak
+kod=im
+kolej=okul
+koleksiyon=derleme
+koloni=sömürge
+komedi=güldürü
+komisyon=kurul
+
+kompleks=karmaşık yapı
+kompozisyon=yükyazı
+kompresör=sıkıştırıcı
+komünizm=ortakçılık
+konsantre=yoğun
+konser=dinleti
+
+konsolos=elçilik görevlisi
+konsültasyon=danışma
+kontak=bağlantı
+
+kontrast=karşıtlık
+kontrat=sözleşme
+kontrol=denetim
+
+
+koordinasyon=eşgüdüm
+
+kordon=bağ
+koridor=geçit
+kornea=göz tabakası
+kornet=üflemeli çalgı
+korporasyon=ortaklık
+
+kortej=alay
+kostüm=giysi
+kota=pay
+kotasyon=değerleme
+krater=çukur
+kravat=boyunbağı
+kredi=borçlanma
+
+kreş=çocuk evi
+kriz=bunaltı
+krokodil=timsah
+krom=öğe
+kronik=süreğen
+kronometre=süreölçer
+kuaför=saç ustası
+kuartet=dörtlü
+kulis=alan arkası
+kulüp=dernek
+kupa=kadeh
+kur=dönem
+kuratör=sergi yöneticisi
+kurdele=şerit
+kurgu=düzenleme
+kurs=öğreti
+kurye=ulak
+kutu=sandık
+kübik=küplü
+kült=tapınım
+kültür=ekin
+küre=yuvar
+kürsü=konuşma yeri
+kütikül=dış zar
+
+
 
